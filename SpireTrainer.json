@@ -1,0 +1,12 @@
+{
+  "id": "SpireTrainer",
+  "name": "Spire Trainer",
+  "author": "Dor",
+  "description": "F1 trainer menu. Cheats are sent as the game's own networked console commands, so they stay in sync in multiplayer without the other players needing the mod.",
+  "version": "1.0.0",
+  "min_game_version": "0.107.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
